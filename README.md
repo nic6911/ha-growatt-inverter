@@ -6,7 +6,11 @@ Local Home Assistant integration for Growatt RS485 inverters through the
 
 No cloud, no ShineServer, no Modbus port on the Home Assistant host.
 
-> **Status:** `0.1.0-beta.1`. The SPH3600 (SPH 3000-6000TL BL-UP) path is the
+**For wiring look here:** [Wiring Growatt to Modbus](https://github.com/nic6911/ESP32_Modbus_Module/blob/main/docs/growatt-connection-guide.md)
+
+[![Open in Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=nic6911&repository=ha-growatt-inverter&category=integration)
+
+> **Status:** `0.1.0-beta.2`. The SPH3600 (SPH 3000-6000TL BL-UP) path is the
 > first hardware validation target. Other Growatt profiles are included as beta.
 
 ## Supported
